@@ -1,5 +1,9 @@
 # delivery-note-generator 钢结构送货单生成器
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/zzb666888/delivery-note-generator?style=social)](https://github.com/zzb666888/delivery-note-generator/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/zzb666888/delivery-note-generator)](https://github.com/zzb666888/delivery-note-generator/issues)
+
 单文件 Python 工具，按 JSON 配置生成钢结构送货单 / 发货单 Excel（.xlsx）。
 
 ## 功能
@@ -24,3 +28,9 @@ python build_delivery_note.py --config delivery_data.json --out 钢结构产品�
 
 ## 许可证
 MIT，见 LICENSE。
+
+
+## 反馈与贡献
+- 试用中遇到问题：欢迎提 Issue，请附输入示例、期望结果和实际结果（注意打码客户/项目信息）。
+- 想要新功能：提 Issue 说明使用场景；有代码改进欢迎 PR。
+- 如果这个工具帮到了你，欢迎 Star 让更多同行看到。
